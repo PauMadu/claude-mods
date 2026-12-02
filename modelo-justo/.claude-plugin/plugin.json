@@ -1,0 +1,1 @@
+{ "name": "modelo-justo", "version": "0.1.0", "description": "Elige Haiku, Sonnet u Opus según la dificultad de cada petición con una regla de puntuación visible, y avisa en cada cambio.", "types": "./types/index.d.ts" }

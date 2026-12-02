@@ -1,0 +1,1 @@
+{ "name": "mission-control", "version": "0.1.0", "description": "Panel en tiempo real con los agentes y subagentes en paralelo: estado (en curso, terminado, error) y tarea de cada uno.", "types": "./types/index.d.ts" }

@@ -1,0 +1,10 @@
+{
+  "name": "paumadu-mods",
+  "owner": { "name": "PauMadu" },
+  "plugins": [
+    { "name": "modo-aprendiz", "source": "./modo-aprendiz", "description": "Explica en una frase cada concepto nuevo, sin repetir." },
+    { "name": "mission-control", "source": "./mission-control", "description": "Panel en tiempo real de agentes y subagentes en paralelo." },
+    { "name": "prompt-enhancer", "source": "./prompt-enhancer", "description": "Convierte una idea suelta en un prompt estructurado editable." },
+    { "name": "modelo-justo", "source": "./modelo-justo", "description": "Elige Haiku, Sonnet u Opus según la dificultad, con regla visible." }
+  ]
+}

@@ -1,0 +1,1 @@
+{ "name": "prompt-enhancer", "version": "0.1.0", "description": "Convierte una idea suelta en un prompt estructurado (objetivo, contexto, restricciones, formato de salida) y lo deja en la caja de texto para editarlo antes de enviarlo.", "types": "./types/index.d.ts" }
